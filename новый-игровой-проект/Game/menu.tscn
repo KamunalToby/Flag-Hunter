@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dsp37j5dpi64f"]
+
+[ext_resource type="Script" uid="uid://2qxqaq5st02c" path="res://Game/coreScript.cs" id="1_t1iua"]
+
+[node name="MainMenu" type="Node2D" unique_id=1395017615]
+script = ExtResource("1_t1iua")

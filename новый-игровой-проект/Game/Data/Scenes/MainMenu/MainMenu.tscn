@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://1878elhyrpsn"]
+
+[node name="MainMenu" type="Control" unique_id=1480637495]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="." unique_id=1443587671]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.18047169, 0.1685504, 0.3240288, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=425417188]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MenuButtons" type="VBoxContainer" parent="CenterContainer" unique_id=1727599445]
+custom_minimum_size = Vector2(260, 48)
+layout_mode = 2
+
+[node name="Title" type="Label" parent="CenterContainer/MenuButtons" unique_id=593710859]
+layout_mode = 2
+text = "STAGE ONE: FLAG HUNT"
+horizontal_alignment = 1
+
+[node name="StartButton" type="Button" parent="CenterContainer/MenuButtons" unique_id=1988186131]
+layout_mode = 2
+text = "Начать экзамен"
+
+[node name="QuitButton" type="Button" parent="CenterContainer/MenuButtons" unique_id=239636897]
+layout_mode = 2
+text = "Выход"
