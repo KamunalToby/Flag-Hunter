@@ -1,5 +1,8 @@
 [gd_scene format=3 uid="uid://1878elhyrpsn"]
 
+[ext_resource type="Script" path="res://Game/Data/Scripts/MainMenu.cs" id="1_1mjni"]
+[ext_resource type="FontFile" uid="uid://beegtor87hsrm" path="res://Game/Assets/Fonts/16x8pxl-sans.ttf" id="1_hoh5l"]
+
 [node name="MainMenu" type="Control" unique_id=1480637495]
 layout_mode = 3
 anchors_preset = 15
@@ -7,6 +10,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_1mjni")
 
 [node name="Background" type="ColorRect" parent="." unique_id=1443587671]
 layout_mode = 1
@@ -31,6 +35,8 @@ layout_mode = 2
 
 [node name="Title" type="Label" parent="CenterContainer/MenuButtons" unique_id=593710859]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("1_hoh5l")
+theme_override_font_sizes/font_size = 30
 text = "STAGE ONE: FLAG HUNT"
 horizontal_alignment = 1
 
@@ -41,3 +47,6 @@ text = "Начать экзамен"
 [node name="QuitButton" type="Button" parent="CenterContainer/MenuButtons" unique_id=239636897]
 layout_mode = 2
 text = "Выход"
+
+[connection signal="pressed" from="CenterContainer/MenuButtons/StartButton" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="CenterContainer/MenuButtons/QuitButton" to="." method="_on_quit_button_pressed"]

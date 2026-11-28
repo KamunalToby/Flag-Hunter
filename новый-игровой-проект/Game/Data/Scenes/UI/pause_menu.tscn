@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://dlpk1376ck8qd"]
+
+[ext_resource type="Script" uid="uid://s8d4rh61cafd" path="res://Game/Data/Scripts/PauseMenu.cs" id="1_pk5a1"]
+
+[node name="PauseMenu" type="Control" unique_id=1605386131]
+process_mode = 2
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pk5a1")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=2031158313]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="." unique_id=874927726]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.13522708, 0.1362088, 0.12149226, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=446247009]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Title" type="Label" parent="VBoxContainer" unique_id=1346171521]
+layout_mode = 2
+theme_override_font_sizes/font_size = 54
+text = "ПАУЗА"
+
+[node name="ResumeButton" type="Button" parent="VBoxContainer" unique_id=2035804004]
+layout_mode = 2
+theme_override_font_sizes/font_size = 54
+text = "Продолжить"
+
+[node name="MainMenuButton" type="Button" parent="VBoxContainer" unique_id=706145008]
+layout_mode = 2
+theme_override_font_sizes/font_size = 54
+text = "В главное меню"

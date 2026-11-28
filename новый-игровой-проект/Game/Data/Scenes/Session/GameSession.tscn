@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://Game/Data/Scripts/GameSession.cs" id="1_session"]
+[ext_resource type="PackedScene" path="res://Game/Data/Scenes/UI/pause_menu.tscn" id="2_pause"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_placeholder"]
+
+[node name="GameSession" type="Node3D"]
+script = ExtResource("1_session")
+
+[node name="PlaceholderMesh" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_placeholder")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.9510899, 0.30891412, 0, -0.30891412, 0.9510899, 0, 1.573056, 2.9449596)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.93687487, -0.048986882, -0.34621635, 0.3496648, 0.13125308, 0.92763525, 0, -0.9901378, 0.1400967, 0, 2.54114, 0)
+
+[node name="PauseMenu" parent="." instance=ExtResource("2_pause")]

@@ -1,3 +1,18 @@
-# Godot 4+ specific ignores
+# Godot editor cache and generated files
 .godot/
-/android/
+.import/
+
+# C# / .NET build output
+bin/
+obj/
+.mono/
+
+# Exported builds
+/build/
+/export/
+
+# IDE and OS noise
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
